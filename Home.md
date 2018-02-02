@@ -12,7 +12,16 @@ Pin used on ESP8266:
 * Relay4(Empty) - 
 * DS18B20 - 0
 * Servo(Feeder) - 15
-* 3 Buttons - A0
+* 3 Buttons - A0 (START, FOOD ON/OFF, LCD Back Light)
+
+Default times:
+* First LED on;
+* After 5 min feeding on;
+* After 15 min Air pump on;
+* After 60 min Air pump off;
+* After 30 min LED off;
+
+Delay time between runs is 5 min.
 
 Used libraries:
 * LCD screen - https://github.com/lucasmaziero/LiquidCrystal_I2C
